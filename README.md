@@ -152,7 +152,7 @@ The FAQ dataset (`data/faq.json`) covers **20 curated business operations topics
 ## Built By
 
 **Satya Pushyami Battu**
-BSc Computer Science (First Class Honours), Anglia Ruskin University  
+BEng Computer Science (First Class Honours), Anglia Ruskin University  
 MSc AI candidate, King's College London (Sept 2026)  
 [GitHub](https://github.com/satyabattu) · [LinkedIn](https://linkedin.com/in/satyeabattu)
 
