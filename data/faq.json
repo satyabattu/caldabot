@@ -1,0 +1,86 @@
+[
+  {
+    "question": "How do I register a startup in India?",
+    "answer": "To register a startup in India, you can incorporate as a Private Limited Company (most recommended), LLP, or Sole Proprietorship. For a Pvt Ltd: apply for DSC (Digital Signature Certificate), DIN (Director Identification Number), then file SPICe+ form on the MCA portal. Register on the Startup India portal for tax exemptions and government benefits. The entire process takes 7-15 working days."
+  },
+  {
+    "question": "What is the difference between a Private Limited Company and an LLP?",
+    "answer": "A Private Limited Company (Pvt Ltd) offers limited liability, easier fundraising from investors, and better credibility but requires more compliance. An LLP (Limited Liability Partnership) has lower compliance burden, flexible profit sharing, and is better for service-based businesses. Startups seeking VC funding should go with Pvt Ltd; small professional firms or bootstrapped businesses can opt for LLP."
+  },
+  {
+    "question": "How do I hire my first employee?",
+    "answer": "To hire your first employee: define the role clearly with a job description, source candidates via LinkedIn, Naukri, or referrals, conduct structured interviews, and make an offer letter. Legally, you need to register for PF (Provident Fund) once you have 20+ employees, and ESI once you have 10+. Draft an employment agreement covering role, compensation, IP ownership, and confidentiality. Use tools like Razorpay Payroll or Zoho Payroll for compliance."
+  },
+  {
+    "question": "What are the tax obligations for a startup in India?",
+    "answer": "Startups in India must file GST returns (if turnover exceeds Rs 40 lakhs for goods or Rs 20 lakhs for services), pay advance tax quarterly, file annual income tax returns, and maintain proper books of accounts. DPIIT-recognized startups can avail 3-year income tax holiday under Section 80-IAC. Hire a CA early to avoid compliance issues."
+  },
+  {
+    "question": "How do I create an effective business workflow?",
+    "answer": "To create an effective business workflow: map your current process end-to-end, identify bottlenecks and redundant steps, define clear roles and responsibilities using a RACI matrix, digitize repetitive tasks using automation tools (Zapier, n8n, Make), and set measurable KPIs for each step. Review and iterate the workflow quarterly. Tools like Notion, Asana, or Monday.com help visualize and manage workflows."
+  },
+  {
+    "question": "What tools should a startup use for project management?",
+    "answer": "Popular project management tools for startups include: Notion (all-in-one docs + tasks, great for small teams), Asana (task tracking, timelines), Trello (kanban boards, simple), Jira (best for tech teams with sprints), and Linear (fast, developer-friendly). For early-stage startups, Notion or Trello is usually sufficient. As you scale, migrate to Asana or Jira."
+  },
+  {
+    "question": "How do I build a remote team effectively?",
+    "answer": "To build an effective remote team: hire for communication skills and self-discipline, not just technical ability. Set clear async-first communication norms using Slack or Teams. Use Loom for video updates instead of unnecessary meetings. Define working hours overlap expectations. Conduct weekly 1:1s and monthly team retrospectives. Use time-tracking tools like Toggl only if needed. Culture-building through virtual offsites and recognition programs helps retention."
+  },
+  {
+    "question": "What is a SOP and why does a startup need it?",
+    "answer": "A Standard Operating Procedure (SOP) is a documented step-by-step process for recurring tasks. Startups need SOPs to ensure consistency as the team scales, reduce dependency on specific individuals, onboard new hires faster, and maintain quality. Start with SOPs for your most critical or error-prone processes like customer onboarding, billing, or support. Tools like Notion, Confluence, or even Google Docs work well for maintaining SOPs."
+  },
+  {
+    "question": "How do I manage cash flow in a startup?",
+    "answer": "Cash flow management is critical for startup survival. Key practices: maintain a 13-week rolling cash flow forecast, invoice clients promptly and follow up on receivables, negotiate longer payment terms with vendors, keep 3-6 months of runway in reserve, and separate business and personal accounts. Use accounting software like Zoho Books, QuickBooks, or Tally. Monitor your burn rate and runway monthly. Avoid overhiring during early stages."
+  },
+  {
+    "question": "How do I get funding for my startup?",
+    "answer": "Funding options for startups include: Bootstrapping (self-funded, full control), Angel Investors (early stage, typically Rs 25L - 2Cr), Venture Capital (Series A onwards, larger cheques), Government Grants (Startup India Seed Fund, BIRAC, SIDBI), and Revenue-based financing. To raise from angels/VCs: build an MVP, show traction, prepare a pitch deck (problem, solution, market size, team, financials), and approach investors via warm introductions or platforms like LetsVenture or AngelList India."
+  },
+  {
+    "question": "What is a pitch deck and what should it include?",
+    "answer": "A pitch deck is a short presentation (10-15 slides) used to pitch your startup to investors. Key slides: Cover (company name, tagline), Problem, Solution, Product Demo/Screenshots, Market Size (TAM/SAM/SOM), Business Model, Traction, Team, Financials (revenue, burn, projections), and Ask (how much you're raising and how you'll use it). Keep it visual, concise, and story-driven. Avoid cluttered slides with too much text."
+  },
+  {
+    "question": "How do I write a business plan?",
+    "answer": "A business plan includes: Executive Summary, Company Description, Market Analysis (target audience, competitors), Product/Service Description, Marketing and Sales Strategy, Operational Plan, Team Overview, and Financial Projections (P&L, cash flow, break-even). For startups, a lean canvas (1-page business model) is often more practical than a full business plan. Full plans are typically needed for bank loans or grant applications."
+  },
+  {
+    "question": "How do I set up payroll for my startup?",
+    "answer": "To set up payroll: define your salary structure (basic, HRA, allowances), register for TAN (Tax Deduction Account Number), deduct and deposit TDS monthly, file quarterly TDS returns, issue Form 16 to employees annually. If you have 20+ employees, PF registration is mandatory. Use payroll software like Razorpay Payroll, Keka, or Zoho Payroll to automate calculations and compliance. Always maintain payslip records."
+  },
+  {
+    "question": "What is product-market fit and how do I know if I have it?",
+    "answer": "Product-market fit (PMF) means your product satisfies strong market demand. Signs you have PMF: users return without prompting, Net Promoter Score (NPS) is above 40, organic word-of-mouth growth, low churn rate, and users are genuinely upset at the idea of losing your product (Sean Ellis test: 40%+ say they'd be 'very disappointed'). To find PMF: talk to customers constantly, iterate fast, focus on a narrow niche first before expanding."
+  },
+  {
+    "question": "How do I protect my startup's intellectual property?",
+    "answer": "To protect your startup's IP: file patents for novel inventions (process takes 2-5 years, costly but valuable), register trademarks for your brand name and logo (takes 18-24 months in India), use copyright for creative works (automatic but registration adds legal protection), and protect trade secrets through NDAs and employment agreements with IP assignment clauses. Consult an IP attorney early. Ensure all contractor and employee contracts assign IP rights to the company."
+  },
+  {
+    "question": "How do I automate repetitive business tasks?",
+    "answer": "To automate repetitive tasks: first identify tasks that are rule-based, high-frequency, and time-consuming. Use tools like Zapier or n8n for workflow automation (e.g., auto-send email when a form is submitted), use RPA tools like UiPath for desktop automation, use AI tools for document processing and data entry, and set up auto-reporting dashboards using Google Looker Studio or Power BI. Start with 2-3 high-impact automations before scaling."
+  },
+  {
+    "question": "What is the best way to onboard new employees?",
+    "answer": "A strong onboarding process includes: pre-boarding (send welcome email, set up accounts before day 1), orientation (company mission, values, team intros), role-specific training (tools, processes, SOPs), a 30-60-90 day plan with clear goals, and a buddy/mentor system. Use a digital onboarding checklist in Notion or Google Docs. Check in at 1 week, 1 month, and 3 months. Good onboarding reduces early attrition significantly."
+  },
+  {
+    "question": "How do I set KPIs for my business?",
+    "answer": "KPIs (Key Performance Indicators) should be SMART: Specific, Measurable, Achievable, Relevant, Time-bound. For startups, common KPIs include MRR (Monthly Recurring Revenue), CAC (Customer Acquisition Cost), LTV (Lifetime Value), Churn Rate, NPS, and Burn Rate. Limit to 5-7 KPIs at a time. Review weekly/monthly in a dashboard. Align KPIs to your current stage: early stage focus on growth and retention, later stage on profitability."
+  },
+  {
+    "question": "How do I handle customer complaints effectively?",
+    "answer": "To handle customer complaints: acknowledge the issue promptly (within 24 hours), apologize sincerely without making excuses, investigate and understand the root cause, offer a resolution (refund, replacement, fix), follow up to confirm satisfaction, and internally document the complaint to prevent recurrence. Use a helpdesk tool like Freshdesk, Zendesk, or even a shared Gmail inbox for tracking. Treat complaints as free product feedback."
+  },
+  {
+    "question": "What is the difference between B2B and B2C business models?",
+    "answer": "B2B (Business to Business) means you sell to other companies. Sales cycles are longer, deal sizes are larger, relationships matter more, and decisions involve multiple stakeholders. B2C (Business to Consumer) means you sell directly to individuals. Sales cycles are shorter, volume is higher, marketing drives acquisition, and emotional appeal matters. Some businesses are B2B2C (sell to businesses who serve consumers). Your pricing, marketing, and sales strategy differ significantly between the two."
+  },
+  {
+    "question": "How do I create a marketing strategy for my startup?",
+    "answer": "A startup marketing strategy should include: defining your ICP (Ideal Customer Profile), choosing 2-3 acquisition channels (SEO, paid ads, content, LinkedIn, referrals), crafting a clear value proposition, setting a monthly marketing budget and CAC target, and tracking what works. Early-stage startups should focus on content marketing and community building over paid ads. Build a presence on platforms where your customers actually spend time. Consistency beats virality."
+  }
+]
